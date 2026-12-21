@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>كافيه Bebo | المنيو</title>
+<meta name="description" content="منيو كافيه Bebo بالصور: القهوة، الشاي، المشروبات الساخنة، الصودا، الفرش والماركت. الأسعار كاملة.">
+<meta name="theme-color" content="#FFF8F1">
+<meta property="og:title" content="كافيه Bebo | المنيو">
+<meta property="og:description" content="منيو كافيه Bebo كامل بالأسعار والصور.">
+<meta property="og:image" content="img/hero.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233E2415'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' fill='%23F2711C'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script>document.documentElement.classList.add('js');</script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Lalezar&display=swap" rel="stylesheet">
+<style>
+:root{
+  --brown:#3E2415; --brown-2:#5A3620; --brown-3:#241207;
+  --white:#fff; --field:#FFF8F1; --field-2:#FFF1E3;
+  --orange:#F2711C; --orange-2:#FF8A3D; --orange-deep:#C24A0A; --orange-soft:#FFC79B;
+  --ink:#2A1A12; --muted:#7C6353; --hair:rgba(62,36,21,.12);
+  --r-lg:24px; --r-md:18px;
+  --shadow:0 18px 40px rgba(62,36,21,.13);
+  --shadow-s:0 8px 20px rgba(62,36,21,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;color-scheme:light}
+body{margin:0;background:var(--field);color:var(--ink);
+  font-family:'Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;
+  -webkit-text-size-adjust:100%;padding-bottom:104px;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(820px,100% - 28px);margin-inline:auto}
+
+/* ---------- hero (light) ---------- */
+.hero{position:relative;color:var(--ink);background:var(--field);
+  padding:calc(14px + env(safe-area-inset-top)) 0 0;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(90% 60% at 100% 0,rgba(242,113,28,.14),rgba(242,113,28,0) 62%),
+             radial-gradient(70% 50% at 0 20%,rgba(62,36,21,.06),rgba(62,36,21,0) 60%)}
+.hero-top{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 18px}
+.wordmark{font-family:'Lalezar',cursive;font-size:1.15rem;letter-spacing:.02em;color:var(--brown)}
+.tel-chip{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:800;color:var(--brown);
+  background:#fff;border:1px solid rgba(62,36,21,.12);padding:7px 13px;border-radius:999px;box-shadow:var(--shadow-s)}
+.hero-body{position:relative;z-index:2;padding:16px 22px 4px;text-align:center}
+.kicker{display:inline-flex;align-items:center;gap:10px;margin:0 0 10px;font-size:.72rem;font-weight:800;
+  letter-spacing:.4em;color:var(--orange-deep)}
+.kicker::before,.kicker::after{content:"";width:26px;height:1px;background:rgba(194,74,10,.45)}
+.brand{font-family:'Lalezar',cursive;margin:0;line-height:.92}
+.brand span{display:block;font-size:clamp(1.3rem,5.4vw,1.7rem);color:var(--brown-2);letter-spacing:.12em}
+.brand b{display:block;font-size:clamp(4.2rem,20vw,6.6rem);color:var(--orange);font-weight:400;line-height:.9;
+  text-shadow:0 10px 26px rgba(242,113,28,.22)}
+.addr{margin:12px 0 0;font-size:.92rem;font-weight:700;color:var(--muted)}
+.cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;font-weight:800;font-size:.92rem}
+.btn-order{background:linear-gradient(160deg,#FF9A45,#E85D04);color:#fff;box-shadow:0 16px 30px rgba(232,93,4,.34)}
+.btn-ghost{background:#fff;color:var(--brown);border:1px solid rgba(62,36,21,.16);box-shadow:var(--shadow-s)}
+.btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.hero-media{position:relative;z-index:1;margin:18px 16px 0;border-radius:26px;overflow:hidden;
+  aspect-ratio:16/10;box-shadow:var(--shadow);background:var(--field-2)}
+.hero-media img{width:100%;height:100%;object-fit:cover;transform-origin:55% 45%;
+  animation:kb 26s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.02) translate3d(0,0,0)}to{transform:scale(1.14) translate3d(-1.5%,-2%,0)}}
+.hero-cue{position:relative;z-index:2;text-align:center;padding:14px 0 16px;font-size:.72rem;letter-spacing:.32em;color:var(--muted)}
+.hero-cue i{display:block;width:1px;height:20px;margin:0 auto 8px;background:linear-gradient(180deg,rgba(62,36,21,.45),transparent);animation:cue 2.2s ease-in-out infinite}
+@keyframes cue{0%,100%{opacity:.3;transform:translateY(-3px)}50%{opacity:1;transform:translateY(3px)}}
+
+@media (min-width:900px){
+  .hero-body{padding:10px 22px 2px}
+  .brand b{font-size:clamp(4rem,7vw,5rem)}
+  .addr{margin-top:10px}
+  .cta{margin-top:14px}
+  .hero-media{margin:14px auto 0;width:min(1040px,calc(100% - 48px));aspect-ratio:auto;
+    height:clamp(180px,25vh,300px)}
+  .hero-cue{padding:10px 0 12px}
+}
+
+/* ---------- nav ---------- */
+.navbar{position:sticky;top:0;z-index:40;background:rgba(255,248,241,.94);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--hair);box-shadow:0 6px 18px rgba(62,36,21,.05)}
+.navscroll{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.navscroll::-webkit-scrollbar{display:none}
+.navtrack{display:flex;gap:8px;padding:10px 14px;width:max-content}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:9px 15px;border-radius:999px;font-size:.85rem;font-weight:800;
+  white-space:nowrap;background:#fff;color:var(--brown);border:1px solid var(--hair);box-shadow:var(--shadow-s);transition:.2s}
+.chip i{font-style:normal;font-family:'Lalezar',cursive;font-size:.74rem;color:var(--orange);letter-spacing:.04em}
+.chip.active{background:linear-gradient(160deg,#6B4227,#3E2415);color:#fff;border-color:var(--brown)}
+.chip.active i{color:var(--orange-soft)}
+
+/* ---------- featured ---------- */
+.feat{padding:26px 0 4px}
+.feat-head{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin:0 0 12px}
+.feat-head h2{font-family:'Lalezar',cursive;font-size:1.6rem;margin:0;color:var(--brown);line-height:1}
+.feat-head span{font-size:.74rem;font-weight:800;color:var(--orange-deep);letter-spacing:.08em}
+.fscroll{display:flex;gap:12px;overflow-x:auto;padding:4px 0 12px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.fscroll::-webkit-scrollbar{display:none}
+.fcard{flex:0 0 148px;scroll-snap-align:start;background:#fff;border-radius:var(--r-md);overflow:hidden;
+  border:1px solid rgba(62,36,21,.07);box-shadow:var(--shadow-s);transition:.24s}
+.fcard:active{transform:scale(.98)}
+.fpic{display:block;aspect-ratio:1/1;overflow:hidden;background:var(--field-2)}
+.fpic img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.fcard:hover .fpic img{transform:scale(1.07)}
+.fmeta{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:9px 11px 10px}
+.fname{font-weight:800;font-size:.84rem;color:var(--brown)}
+.fprice{font-weight:900;font-size:.95rem;color:var(--orange);font-variant-numeric:tabular-nums}
+.fprice small{font-size:.62rem;font-weight:800;color:var(--muted);margin-inline-start:1px}
+
+/* ---------- strip ---------- */
+.strip{overflow:hidden;padding:6px 0 2px;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.strip-track{display:flex;gap:10px;width:max-content;animation:marq 34s ease-in-out infinite alternate}
+.strip:hover .strip-track{animation-play-state:paused}
+.strip img{width:96px;height:96px;object-fit:cover;border-radius:14px;box-shadow:var(--shadow-s)}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- sections ---------- */
+main{padding:8px 0 6px}
+.sec{margin:0 0 30px;scroll-margin-top:64px}
+.banner{position:relative;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow);isolation:isolate}
+.banner>img{width:100%;height:190px;object-fit:cover}
+.bov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(36,18,7,.12) 0%,rgba(36,18,7,.55) 58%,rgba(36,18,7,.86) 100%)}
+.btxt{position:absolute;inset-inline:16px;bottom:44px;display:flex;align-items:flex-end;gap:10px;color:#fff}
+.bnum{font-family:'Lalezar',cursive;font-size:2.4rem;line-height:.75;color:transparent;-webkit-text-stroke:1.4px rgba(255,199,155,.85)}
+.btxt h2{font-family:'Lalezar',cursive;font-size:1.9rem;margin:0;line-height:.9;text-shadow:0 6px 18px rgba(0,0,0,.45)}
+.bcount{margin-inline-start:auto;font-size:.72rem;font-weight:800;background:rgba(242,113,28,.92);color:#fff;
+  padding:5px 11px;border-radius:999px;letter-spacing:.02em}
+.btag{position:absolute;inset-inline:16px;bottom:14px;margin:0;font-size:.78rem;font-weight:700;color:#F6E3D2}
+
+/* rows layout (coffee) */
+.rows{background:#fff;border:1px solid rgba(62,36,21,.08);border-radius:var(--r-lg);box-shadow:var(--shadow);
+  margin-top:12px;padding:6px 8px}
+.row{display:flex;align-items:center;gap:12px;padding:9px 8px;border-bottom:1px solid var(--hair)}
+.row:last-child{border-bottom:0}
+.thumb{flex:0 0 auto;width:58px;height:58px;border-radius:16px;overflow:hidden;background:var(--field-2);box-shadow:inset 0 0 0 1px rgba(62,36,21,.06)}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:.45s}
+.row:hover .thumb img{transform:scale(1.08)}
+.row .txt{display:flex;flex-direction:column;gap:2px}
+.nm{font-weight:800;font-size:1.02rem;color:var(--brown)}
+.dots{flex:1;border-bottom:1.5px dotted rgba(62,36,21,.24);transform:translateY(-3px);min-width:14px}
+.pr{font-weight:900;font-size:1.18rem;color:var(--orange);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pr small{font-size:.66rem;font-weight:800;color:var(--muted);margin-inline-start:2px}
+
+/* tea cards */
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}
+.tcard{display:flex;align-items:center;gap:9px;background:#fff;border:1px solid rgba(62,36,21,.08);border-radius:16px;
+  padding:9px 10px;box-shadow:var(--shadow-s);transition:.2s}
+.tcard:active{transform:scale(.985)}
+.tthumb{flex:0 0 auto;width:40px;height:40px;border-radius:12px;overflow:hidden;background:var(--field-2)}
+.tthumb img{width:100%;height:100%;object-fit:cover}
+.tname{font-weight:800;font-size:.86rem;color:var(--brown);line-height:1.25}
+.tpr{margin-inline-start:auto;font-weight:900;font-size:.95rem;color:var(--orange);font-variant-numeric:tabular-nums}
+.tpr small{font-size:.58rem;font-weight:800;color:var(--muted)}
+
+/* photo tiles (hot) */
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.ptile{display:block;background:#fff;border-radius:var(--r-md);overflow:hidden;border:1px solid rgba(62,36,21,.08);
+  box-shadow:var(--shadow-s);transition:.22s}
+.ptile:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.pimg{display:block;aspect-ratio:4/3;overflow:hidden;background:var(--field-2)}
+.pimg img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.ptile:hover .pimg img{transform:scale(1.06)}
+.pbody{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:9px 11px 11px}
+.pname{font-weight:800;font-size:.9rem;color:var(--brown)}
+.ppr{font-weight:900;font-size:1.02rem;color:var(--orange);font-variant-numeric:tabular-nums}
+.ppr small{font-size:.6rem;font-weight:800;color:var(--muted)}
+
+/* photo tiles (soda, light) */
+.dgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;background:#fff;
+  padding:12px;border-radius:var(--r-lg);box-shadow:var(--shadow);border:1px solid rgba(62,36,21,.07)}
+.dtile{display:block;border-radius:16px;overflow:hidden;background:var(--field-2);transition:.22s}
+.dtile:hover{box-shadow:var(--shadow-s)}
+.dimg{display:block;aspect-ratio:1/1;overflow:hidden}
+.dimg img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.dtile:hover .dimg img{transform:scale(1.06)}
+.dname{display:block;padding:8px 10px 0;font-weight:800;font-size:.86rem;color:var(--brown)}
+.dpr{display:block;padding:0 10px 10px;font-weight:900;font-size:1.02rem;color:var(--orange);font-variant-numeric:tabular-nums}
+.dpr small{font-size:.6rem;font-weight:800;color:var(--muted)}
+
+/* fresh tiles */
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.ftile{display:block;background:linear-gradient(180deg,#fff,#FFF6EC);border:1px solid rgba(242,113,28,.16);
+  border-radius:var(--r-md);overflow:hidden;box-shadow:var(--shadow-s);transition:.22s}
+.ftile:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.fimg{display:block;aspect-ratio:5/4;overflow:hidden;background:var(--field-2)}
+.fimg img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.ftile:hover .fimg img{transform:scale(1.06)}
+.frow{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:8px 11px 10px;
+  border-top:2px solid rgba(242,113,28,.35)}
+.fname{font-weight:800;font-size:.9rem;color:var(--brown)}
+.fpr{font-weight:900;font-size:1.02rem;color:var(--orange);font-variant-numeric:tabular-nums}
+.fpr small{font-size:.6rem;font-weight:800;color:var(--muted)}
+
+/* price list (market) */
+.plist{display:grid;grid-template-columns:1fr 1fr;gap:0 22px;background:#fff;border:1px solid rgba(62,36,21,.08);
+  border-radius:var(--r-lg);padding:6px 16px;box-shadow:var(--shadow);margin-top:12px}
+.prow{display:flex;align-items:baseline;gap:7px;padding:10px 0;border-bottom:1px solid var(--hair)}
+.pnm{font-weight:700;font-size:.9rem;color:var(--brown)}
+.pdots{flex:1;border-bottom:1.5px dotted rgba(62,36,21,.22);transform:translateY(-3px);min-width:8px}
+.pp{font-weight:900;font-size:.98rem;color:var(--orange);font-variant-numeric:tabular-nums}
+.pp small{font-size:.58rem;font-weight:800;color:var(--muted)}
+.mstrip{display:flex;gap:8px;margin-top:10px;overflow-x:auto;scrollbar-width:none}
+.mstrip::-webkit-scrollbar{display:none}
+.mstrip img{width:72px;height:72px;border-radius:14px;object-fit:cover;box-shadow:var(--shadow-s)}
+
+/* numbers band (light) */
+.band{background:linear-gradient(165deg,#FFF7EE,#FFEBD9);border:1px solid rgba(242,113,28,.22);
+  border-radius:var(--r-lg);padding:18px 16px;color:var(--ink);box-shadow:var(--shadow)}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center;padding-bottom:14px;
+  border-bottom:1px solid rgba(62,36,21,.12)}
+.nums .n b{display:block;font-family:'Lalezar',cursive;font-size:2.1rem;color:var(--orange-deep);line-height:1}
+.nums .n span{font-size:.72rem;font-weight:700;color:var(--muted)}
+.bars{display:grid;gap:9px;padding-top:14px}
+.bar{display:flex;align-items:center;gap:9px;font-size:.78rem;font-weight:700;color:var(--brown)}
+.bl{flex:0 0 88px}
+.track{flex:1;height:7px;border-radius:99px;background:rgba(62,36,21,.10);overflow:hidden}
+.fill{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#FFB27A,#F2711C);
+  transition:width 1.1s cubic-bezier(.2,.8,.2,1)}
+.bar b{font-variant-numeric:tabular-nums;color:var(--brown)}
+
+/* contact */
+.contact{background:#fff;border:1px solid rgba(62,36,21,.08);border-radius:var(--r-lg);box-shadow:var(--shadow);
+  padding:16px;display:grid;gap:10px}
+.contact h3{font-family:'Lalezar',cursive;font-size:1.35rem;margin:0 0 2px;color:var(--brown)}
+.crow{display:flex;align-items:center;gap:10px;font-size:.92rem;font-weight:700;color:var(--ink)}
+.crow svg{width:20px;height:20px;fill:none;stroke:var(--orange);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.cbtns{display:flex;gap:8px;margin-top:4px;flex-wrap:wrap}
+.cbtn{flex:1;min-width:130px;text-align:center;padding:11px 14px;border-radius:14px;font-weight:800;font-size:.88rem}
+.cbtn.wa{background:linear-gradient(160deg,#FF9A45,#E85D04);color:#fff;box-shadow:0 12px 24px rgba(232,93,4,.32)}
+.cbtn.tel{background:var(--field-2);color:var(--brown);border:1px solid rgba(62,36,21,.12)}
+
+/* colophon (light) */
+.colophon{margin-top:26px;background:linear-gradient(170deg,#FFF4E8,#FFE7D1);color:var(--ink);
+  padding:26px 0 30px;border-radius:28px 28px 0 0;border-top:1px solid rgba(242,113,28,.18)}
+.colophon .wrap{text-align:center}
+.mark{font-family:'Lalezar',cursive;font-size:1.5rem;margin:0;color:var(--brown)}
+.addr2{font-size:.82rem;margin:6px 0 0;color:var(--muted)}
+.tel2{font-size:.9rem;margin:8px 0 0;font-weight:800}
+.tel2 a{color:var(--orange-deep)}
+.design{margin-top:18px;padding-top:16px;border-top:1px solid rgba(62,36,21,.12);
+  display:flex;flex-direction:column;align-items:center;gap:8px}
+.badge{width:34px;height:34px;border-radius:12px;background:linear-gradient(160deg,#FF9A45,#E85D04);
+  display:grid;place-items:center;font-family:'Lalezar',cursive;font-size:1.1rem;color:#fff}
+.dc{margin:0;font-size:.8rem;line-height:1.7;color:var(--muted);max-width:320px}
+.dc a{color:var(--orange-deep);font-weight:800;border-bottom:1px dashed rgba(194,74,10,.45)}
+.who{display:block;margin-top:6px;font-weight:800;color:var(--brown);font-size:.86rem}
+.ph{display:block;font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.credit-note{display:block;margin-top:8px;font-size:.7rem;color:rgba(62,36,21,.45)}
+
+/* order bar */
+.orderbar{position:fixed;inset-inline:0;bottom:0;z-index:50;padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+  background:linear-gradient(180deg,rgba(255,248,241,0),rgba(255,248,241,.96) 40%);backdrop-filter:blur(6px)}
+.orderbar .inner{display:flex;gap:8px;width:min(820px,100%);margin-inline:auto}
+.orderbar .main{flex:1;text-align:center;padding:14px;border-radius:16px;font-weight:900;font-size:.95rem;
+  background:linear-gradient(160deg,#FF9A45,#E85D04);color:#fff;box-shadow:0 14px 28px rgba(232,93,4,.38)}
+.orderbar .call{width:52px;display:grid;place-items:center;border-radius:16px;background:#fff;border:1px solid rgba(62,36,21,.12);box-shadow:var(--shadow-s)}
+.orderbar .call svg{width:20px;height:20px;fill:none;stroke:var(--brown);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+
+/* reveal */
+.js .rev{opacity:0;transform:translateY(16px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.8,.2,1)}
+.js .rev.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rev{opacity:1;transform:none;transition:none}
+  .hero-media img,.strip-track,.hero-cue i{animation:none}}
+@media (min-width:560px){
+  .banner>img{height:230px}
+  .pgrid,.dgrid,.fgrid{grid-template-columns:repeat(3,1fr)}
+  .tgrid{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-top">
+    <span class="wordmark">كافيه Bebo</span>
+    <a class="tel-chip" href="tel:01113842005">01113842005</a>
+  </div>
+  <div class="hero-body">
+    <p class="kicker">المنيو</p>
+    <h1 class="brand"><span>كافيه</span><b>Bebo</b></h1>
+    <p class="addr">شارع البحر الأعظم - طريق الفنية</p>
+    <div class="cta">
+      <a class="btn btn-order" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.2-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>
+        اطلب على واتساب
+      </a>
+      <a class="btn btn-ghost" href="#menu">شوف المنيو</a>
+    </div>
+  </div>
+  <div class="hero-media"><img src="img/hero.webp" alt="قهوة بتتصب في كافيه Bebo" fetchpriority="high"></div>
+  <div class="hero-cue"><i></i>انزل</div>
+</header>
+
+<nav class="navbar">
+  <div class="navscroll"><div class="navtrack" id="navtrack"><a class="chip" href="#coffee"><i>01</i>القهوة</a><a class="chip" href="#tea"><i>02</i>الشاي</a><a class="chip" href="#hot"><i>03</i>مشروبات ساخنة</a><a class="chip" href="#soda"><i>04</i>الصودا</a><a class="chip" href="#fresh"><i>05</i>الفرش</a><a class="chip" href="#market"><i>06</i>الماركت</a></div></div>
+</nav>
+
+<main>
+  <div class="wrap">
+    <section class="feat">
+      <div class="feat-head"><h2>الأكثر طلباً</h2><span>الأسعار بالجنيه المصري</span></div>
+      <div class="fscroll"><a class="fcard" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%82%D9%87%D9%88%D8%A9%20%D8%AA%D8%B1%D9%83%D9%8A%20%E2%80%94%2025%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="fpic"><img loading="lazy" src="img/c-turkish.webp" alt="قهوة تركي"></span><span class="fmeta"><span class="fname">قهوة تركي</span><span class="fprice">25<small>ج</small></span></span></a><a class="fcard" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%83%D8%A7%D8%A8%D8%AA%D8%B4%D9%8A%D9%86%D9%88%20%D8%AD%D9%84%D9%8A%D8%A8%20%E2%80%94%2045%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="fpic"><img loading="lazy" src="img/h-cappuccino-milk.webp" alt="كابتشينو حليب"></span><span class="fmeta"><span class="fname">كابتشينو حليب</span><span class="fprice">45<small>ج</small></span></span></a><a class="fcard" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%85%D9%88%D8%AE%D9%8A%D8%AA%D9%88%20%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%20%E2%80%94%2055%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="fpic"><img loading="lazy" src="img/s-classic.webp" alt="موخيتو كلاسيك"></span><span class="fmeta"><span class="fname">موخيتو كلاسيك</span><span class="fprice">55<small>ج</small></span></span></a><a class="fcard" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%A7%D9%8A%D8%B3%20%D9%83%D9%88%D9%81%D9%8A%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="fpic"><img loading="lazy" src="img/s-icedcoffee.webp" alt="ايس كوفي"></span><span class="fmeta"><span class="fname">ايس كوفي</span><span class="fprice">60<small>ج</small></span></span></a><a class="fcard" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%85%D8%A7%D9%86%D8%AC%D9%88%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="fpic"><img loading="lazy" src="img/f-mango.webp" alt="مانجو"></span><span class="fmeta"><span class="fname">مانجو</span><span class="fprice">60<small>ج</small></span></span></a><a class="fcard" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%83%D8%B1%D9%83%D8%AF%D9%8A%D9%87%20%E2%80%94%2015%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="fpic"><img loading="lazy" src="img/t-hibiscus.webp" alt="كركديه"></span><span class="fmeta"><span class="fname">كركديه</span><span class="fprice">15<small>ج</small></span></span></a><a class="fcard" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%87%D9%88%D8%AA%20%D8%B4%D9%88%D9%83%D9%84%D8%AA%20%E2%80%94%2050%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="fpic"><img loading="lazy" src="img/h-chocolate.webp" alt="هوت شوكلت"></span><span class="fmeta"><span class="fname">هوت شوكلت</span><span class="fprice">50<small>ج</small></span></span></a><a class="fcard" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%81%D8%B1%D8%A7%D9%88%D9%84%D8%A9%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="fpic"><img loading="lazy" src="img/f-strawberry.webp" alt="فراولة"></span><span class="fmeta"><span class="fname">فراولة</span><span class="fprice">60<small>ج</small></span></span></a></div>
+    </section>
+
+    <div class="strip"><div class="strip-track"><img loading="lazy" src="img/b-fresh.webp" alt=""><img loading="lazy" src="img/s-blueberry.webp" alt=""><img loading="lazy" src="img/c-caramel.webp" alt=""><img loading="lazy" src="img/f-watermelon.webp" alt=""><img loading="lazy" src="img/h-oreo.webp" alt=""><img loading="lazy" src="img/t-milk.webp" alt=""><img loading="lazy" src="img/s-sunshine.webp" alt=""><img loading="lazy" src="img/f-guava.webp" alt=""><img loading="lazy" src="img/c-vanilla.webp" alt=""><img loading="lazy" src="img/s-peach.webp" alt=""><img loading="lazy" src="img/f-kiwi.webp" alt=""><img loading="lazy" src="img/h-sahlab.webp" alt=""><img loading="lazy" src="img/b-fresh.webp" alt=""><img loading="lazy" src="img/s-blueberry.webp" alt=""><img loading="lazy" src="img/c-caramel.webp" alt=""><img loading="lazy" src="img/f-watermelon.webp" alt=""><img loading="lazy" src="img/h-oreo.webp" alt=""><img loading="lazy" src="img/t-milk.webp" alt=""><img loading="lazy" src="img/s-sunshine.webp" alt=""><img loading="lazy" src="img/f-guava.webp" alt=""><img loading="lazy" src="img/c-vanilla.webp" alt=""><img loading="lazy" src="img/s-peach.webp" alt=""><img loading="lazy" src="img/f-kiwi.webp" alt=""><img loading="lazy" src="img/h-sahlab.webp" alt=""></div></div>
+
+    <div id="menu"></div>
+
+  <section class="sec rev" id="coffee">
+    <div class="banner">
+      <img loading="lazy" src="img/b-coffee.webp" alt="القهوة">
+      <span class="bov"></span>
+      <div class="btxt">
+        <span class="bnum">01</span>
+        <h2>القهوة</h2>
+        <span class="bcount">7 صنف</span>
+      </div>
+      <p class="btag">تحميص على البخار، بنغشربها من غير استعجال</p>
+    </div>
+    <div class="rows"><a class="row" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%82%D9%87%D9%88%D8%A9%20%D8%AA%D8%B1%D9%83%D9%8A%20%E2%80%94%2025%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="thumb"><img loading="lazy" src="img/c-turkish.webp" alt="قهوة تركي" width="360" height="360"></span><span class="txt"><span class="nm">قهوة تركي</span></span><span class="dots"></span><span class="pr">25<small>ج</small></span></a><a class="row" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%82%D9%87%D9%88%D8%A9%20%D9%81%D8%B1%D9%86%D8%B3%D8%A7%D9%88%D9%8A%20%E2%80%94%2035%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="thumb"><img loading="lazy" src="img/c-french.webp" alt="قهوة فرنساوي" width="360" height="360"></span><span class="txt"><span class="nm">قهوة فرنساوي</span></span><span class="dots"></span><span class="pr">35<small>ج</small></span></a><a class="row" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%82%D9%87%D9%88%D8%A9%20%D9%85%D8%AD%D9%88%D8%AC%20%E2%80%94%2025%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="thumb"><img loading="lazy" src="img/c-spiced.webp" alt="قهوة محوج" width="360" height="360"></span><span class="txt"><span class="nm">قهوة محوج</span></span><span class="dots"></span><span class="pr">25<small>ج</small></span></a><a class="row" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%82%D9%87%D9%88%D8%A9%20%D8%A8%D9%86%D8%AF%D9%82%20%E2%80%94%2035%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="thumb"><img loading="lazy" src="img/c-hazelnut.webp" alt="قهوة بندق" width="360" height="360"></span><span class="txt"><span class="nm">قهوة بندق</span></span><span class="dots"></span><span class="pr">35<small>ج</small></span></a><a class="row" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%82%D9%87%D9%88%D8%A9%20%D9%83%D8%B1%D8%A7%D9%85%D9%8A%D9%84%20%E2%80%94%2035%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="thumb"><img loading="lazy" src="img/c-caramel.webp" alt="قهوة كراميل" width="360" height="360"></span><span class="txt"><span class="nm">قهوة كراميل</span></span><span class="dots"></span><span class="pr">35<small>ج</small></span></a><a class="row" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%82%D9%87%D9%88%D8%A9%20%D9%81%D8%A7%D9%86%D9%8A%D9%84%D9%8A%D8%A7%20%E2%80%94%2035%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="thumb"><img loading="lazy" src="img/c-vanilla.webp" alt="قهوة فانيليا" width="360" height="360"></span><span class="txt"><span class="nm">قهوة فانيليا</span></span><span class="dots"></span><span class="pr">35<small>ج</small></span></a><a class="row" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%82%D9%87%D9%88%D8%A9%20%D8%B4%D9%88%D9%83%D9%88%D9%84%D8%A7%D8%AA%D9%87%20%E2%80%94%2035%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="thumb"><img loading="lazy" src="img/c-choco.webp" alt="قهوة شوكولاته" width="360" height="360"></span><span class="txt"><span class="nm">قهوة شوكولاته</span></span><span class="dots"></span><span class="pr">35<small>ج</small></span></a></div>
+  </section>
+  <section class="sec rev" id="tea">
+    <div class="banner">
+      <img loading="lazy" src="img/b-tea.webp" alt="الشاي">
+      <span class="bov"></span>
+      <div class="btxt">
+        <span class="bnum">02</span>
+        <h2>الشاي</h2>
+        <span class="bcount">8 صنف</span>
+      </div>
+      <p class="btag">كوباية شاي على مزاجك</p>
+    </div>
+    <div class="tgrid"><a class="tcard" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%B4%D8%A7%D9%8A%20%D8%B9%D8%A7%D8%AF%D9%8A%20%E2%80%94%2015%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="tthumb"><img loading="lazy" src="img/t-plain.webp" alt="شاي عادي"></span><span class="tname">شاي عادي</span><span class="tpr">15<small>ج</small></span></a><a class="tcard" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%B4%D8%A7%D9%8A%20%D8%AD%D9%84%D9%8A%D8%A8%20%E2%80%94%2025%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="tthumb"><img loading="lazy" src="img/t-milk.webp" alt="شاي حليب"></span><span class="tname">شاي حليب</span><span class="tpr">25<small>ج</small></span></a><a class="tcard" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%B4%D8%A7%D9%8A%20%D8%A7%D8%AE%D8%B6%D8%B1%20%D9%86%D8%B9%D9%86%D8%A7%D8%B9%20%E2%80%94%2015%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="tthumb"><img loading="lazy" src="img/t-green.webp" alt="شاي اخضر نعناع"></span><span class="tname">شاي اخضر نعناع</span><span class="tpr">15<small>ج</small></span></a><a class="tcard" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%B4%D8%A7%D9%8A%20%D9%82%D8%B1%D9%86%D9%81%D9%84%20%E2%80%94%2015%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="tthumb"><img loading="lazy" src="img/t-clove.webp" alt="شاي قرنفل"></span><span class="tname">شاي قرنفل</span><span class="tpr">15<small>ج</small></span></a><a class="tcard" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%B4%D8%A7%D9%8A%20%D9%81%D9%88%D8%A7%D9%83%D9%87%20%E2%80%94%2020%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="tthumb"><img loading="lazy" src="img/t-fruit.webp" alt="شاي فواكه"></span><span class="tname">شاي فواكه</span><span class="tpr">20<small>ج</small></span></a><a class="tcard" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%8A%D9%86%D8%B3%D9%88%D9%86%20%E2%80%94%2015%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="tthumb"><img loading="lazy" src="img/t-anise.webp" alt="ينسون"></span><span class="tname">ينسون</span><span class="tpr">15<small>ج</small></span></a><a class="tcard" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%86%D8%B9%D9%86%D8%A7%D8%B9%20%E2%80%94%2015%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="tthumb"><img loading="lazy" src="img/t-mint.webp" alt="نعناع"></span><span class="tname">نعناع</span><span class="tpr">15<small>ج</small></span></a><a class="tcard" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%83%D8%B1%D9%83%D8%AF%D9%8A%D9%87%20%E2%80%94%2015%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="tthumb"><img loading="lazy" src="img/t-hibiscus.webp" alt="كركديه"></span><span class="tname">كركديه</span><span class="tpr">15<small>ج</small></span></a></div>
+  </section>
+  <section class="sec rev" id="hot">
+    <div class="banner">
+      <img loading="lazy" src="img/b-hot.webp" alt="مشروبات ساخنة">
+      <span class="bov"></span>
+      <div class="btxt">
+        <span class="bnum">03</span>
+        <h2>مشروبات ساخنة</h2>
+        <span class="bcount">13 صنف</span>
+      </div>
+      <p class="btag">دفا في الكوباية</p>
+    </div>
+    <div class="pgrid"><a class="ptile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%83%D8%A7%D9%81%D9%8A%20%D9%85%D9%83%D8%B3%20%D8%B3%D8%A7%D8%AF%D9%87%20%E2%80%94%2025%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pimg"><img loading="lazy" src="img/h-cafemix.webp" alt="كافي مكس ساده"></span><span class="pbody"><span class="pname">كافي مكس ساده</span><span class="ppr">25<small>ج</small></span></span></a><a class="ptile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%83%D8%A7%D9%81%D9%8A%20%D9%85%D9%83%D8%B3%20%D8%AD%D9%84%D9%8A%D8%A8%20%E2%80%94%2035%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pimg"><img loading="lazy" src="img/h-cafemix-milk.webp" alt="كافي مكس حليب"></span><span class="pbody"><span class="pname">كافي مكس حليب</span><span class="ppr">35<small>ج</small></span></span></a><a class="ptile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%86%D8%B3%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A8%D9%84%D8%A7%D9%83%20%E2%80%94%2025%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pimg"><img loading="lazy" src="img/h-nescafe-black.webp" alt="نسكافيه بلاك"></span><span class="pbody"><span class="pname">نسكافيه بلاك</span><span class="ppr">25<small>ج</small></span></span></a><a class="ptile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%86%D8%B3%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%E2%80%94%2020%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pimg"><img loading="lazy" src="img/h-nescafe.webp" alt="نسكافيه"></span><span class="pbody"><span class="pname">نسكافيه</span><span class="ppr">20<small>ج</small></span></span></a><a class="ptile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%82%D8%B1%D9%81%D9%87%20%D8%B3%D8%A7%D8%AF%D9%87%20%E2%80%94%2020%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pimg"><img loading="lazy" src="img/h-cinnamon.webp" alt="قرفه ساده"></span><span class="pbody"><span class="pname">قرفه ساده</span><span class="ppr">20<small>ج</small></span></span></a><a class="ptile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%82%D8%B1%D9%81%D9%87%20%D8%AD%D9%84%D9%8A%D8%A8%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pimg"><img loading="lazy" src="img/h-cinnamon-milk.webp" alt="قرفه حليب"></span><span class="pbody"><span class="pname">قرفه حليب</span><span class="ppr">30<small>ج</small></span></span></a><a class="ptile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%87%D9%88%D8%AA%20%D8%A7%D9%88%D8%B1%D9%8A%D9%88%20%E2%80%94%2050%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pimg"><img loading="lazy" src="img/h-oreo.webp" alt="هوت اوريو"></span><span class="pbody"><span class="pname">هوت اوريو</span><span class="ppr">50<small>ج</small></span></span></a><a class="ptile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%87%D9%88%D8%AA%20%D8%B4%D9%88%D9%83%D9%84%D8%AA%20%E2%80%94%2050%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pimg"><img loading="lazy" src="img/h-chocolate.webp" alt="هوت شوكلت"></span><span class="pbody"><span class="pname">هوت شوكلت</span><span class="ppr">50<small>ج</small></span></span></a><a class="ptile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%B3%D8%AD%D9%84%D8%A8%20%E2%80%94%2050%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pimg"><img loading="lazy" src="img/h-sahlab.webp" alt="سحلب"></span><span class="pbody"><span class="pname">سحلب</span><span class="ppr">50<small>ج</small></span></span></a><a class="ptile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%83%D8%A7%D8%A8%D8%AA%D8%B4%D9%8A%D9%86%D9%88%20%D8%B3%D8%A7%D8%AF%D9%87%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pimg"><img loading="lazy" src="img/h-cappuccino.webp" alt="كابتشينو ساده"></span><span class="pbody"><span class="pname">كابتشينو ساده</span><span class="ppr">30<small>ج</small></span></span></a><a class="ptile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%83%D8%A7%D8%A8%D8%AA%D8%B4%D9%8A%D9%86%D9%88%20%D8%AD%D9%84%D9%8A%D8%A8%20%E2%80%94%2045%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pimg"><img loading="lazy" src="img/h-cappuccino-milk.webp" alt="كابتشينو حليب"></span><span class="pbody"><span class="pname">كابتشينو حليب</span><span class="ppr">45<small>ج</small></span></span></a><a class="ptile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%83%D8%A7%D9%83%D8%A7%D9%88%20%E2%80%94%2025%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pimg"><img loading="lazy" src="img/h-cocoa.webp" alt="كاكاو"></span><span class="pbody"><span class="pname">كاكاو</span><span class="ppr">25<small>ج</small></span></span></a><a class="ptile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%83%D8%A7%D9%83%D8%A7%D9%88%20%D8%AD%D9%84%D9%8A%D8%A8%20%E2%80%94%2035%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pimg"><img loading="lazy" src="img/h-cocoa-milk.webp" alt="كاكاو حليب"></span><span class="pbody"><span class="pname">كاكاو حليب</span><span class="ppr">35<small>ج</small></span></span></a></div>
+  </section>
+  <section class="sec rev" id="soda">
+    <div class="banner">
+      <img loading="lazy" src="img/b-soda.webp" alt="الصودا">
+      <span class="bov"></span>
+      <div class="btxt">
+        <span class="bnum">04</span>
+        <h2>الصودا</h2>
+        <span class="bcount">8 صنف</span>
+      </div>
+      <p class="btag">موخيتو بارد ومثلج</p>
+    </div>
+    <div class="dgrid"><a class="dtile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%85%D9%88%D8%AE%D9%8A%D8%AA%D9%88%20%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%20%E2%80%94%2055%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="dimg"><img loading="lazy" src="img/s-classic.webp" alt="موخيتو كلاسيك"></span><span class="dname">موخيتو كلاسيك</span><span class="dpr">55<small>ج</small></span></a><a class="dtile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%85%D9%88%D8%AE%D9%8A%D8%AA%D9%88%20%D8%A8%D9%84%D9%88%D8%A8%D8%B1%D9%8A%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="dimg"><img loading="lazy" src="img/s-blueberry.webp" alt="موخيتو بلوبري"></span><span class="dname">موخيتو بلوبري</span><span class="dpr">60<small>ج</small></span></a><a class="dtile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%85%D9%88%D8%AE%D9%8A%D8%AA%D9%88%20%D8%AE%D9%88%D8%AE%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="dimg"><img loading="lazy" src="img/s-peach.webp" alt="موخيتو خوخ"></span><span class="dname">موخيتو خوخ</span><span class="dpr">60<small>ج</small></span></a><a class="dtile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%85%D9%88%D8%AE%D9%8A%D8%AA%D9%88%20%D9%81%D8%B1%D8%A7%D9%88%D9%84%D9%87%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="dimg"><img loading="lazy" src="img/s-strawberry.webp" alt="موخيتو فراوله"></span><span class="dname">موخيتو فراوله</span><span class="dpr">60<small>ج</small></span></a><a class="dtile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%85%D9%88%D8%AE%D9%8A%D8%AA%D9%88%20%D9%85%D8%A7%D9%86%D8%AC%D9%88%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="dimg"><img loading="lazy" src="img/s-mango.webp" alt="موخيتو مانجو"></span><span class="dname">موخيتو مانجو</span><span class="dpr">60<small>ج</small></span></a><a class="dtile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%85%D9%88%D8%AE%D9%8A%D8%AA%D9%88%20%D9%83%D9%8A%D9%88%D9%8A%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="dimg"><img loading="lazy" src="img/s-kiwi.webp" alt="موخيتو كيوي"></span><span class="dname">موخيتو كيوي</span><span class="dpr">60<small>ج</small></span></a><a class="dtile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%85%D9%88%D8%AE%D9%8A%D8%AA%D9%88%20%D8%B5%D9%86%20%D8%B4%D8%A7%D9%8A%D9%86%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="dimg"><img loading="lazy" src="img/s-sunshine.webp" alt="موخيتو صن شاين"></span><span class="dname">موخيتو صن شاين</span><span class="dpr">60<small>ج</small></span></a><a class="dtile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%A7%D9%8A%D8%B3%20%D9%83%D9%88%D9%81%D9%8A%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="dimg"><img loading="lazy" src="img/s-icedcoffee.webp" alt="ايس كوفي"></span><span class="dname">ايس كوفي</span><span class="dpr">60<small>ج</small></span></a></div>
+  </section>
+  <section class="sec rev" id="fresh">
+    <div class="banner">
+      <img loading="lazy" src="img/b-fresh.webp" alt="الفرش">
+      <span class="bov"></span>
+      <div class="btxt">
+        <span class="bnum">05</span>
+        <h2>الفرش</h2>
+        <span class="bcount">10 صنف</span>
+      </div>
+      <p class="btag">عصير طازة يتعصر قدامك</p>
+    </div>
+    <div class="fgrid"><a class="ftile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%85%D8%A7%D9%86%D8%AC%D9%88%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="fimg"><img loading="lazy" src="img/f-mango.webp" alt="مانجو"></span><span class="frow"><span class="fname">مانجو</span><span class="fpr">60<small>ج</small></span></span></a><a class="ftile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%81%D8%B1%D8%A7%D9%88%D9%84%D8%A9%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="fimg"><img loading="lazy" src="img/f-strawberry.webp" alt="فراولة"></span><span class="frow"><span class="fname">فراولة</span><span class="fpr">60<small>ج</small></span></span></a><a class="ftile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%84%D9%8A%D9%85%D9%88%D9%86%20%D9%86%D8%B9%D9%86%D8%A7%D8%B9%20%E2%80%94%2050%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="fimg"><img loading="lazy" src="img/f-lemonmint.webp" alt="ليمون نعناع"></span><span class="frow"><span class="fname">ليمون نعناع</span><span class="fpr">50<small>ج</small></span></span></a><a class="ftile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%A8%D8%B7%D9%8A%D8%AE%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="fimg"><img loading="lazy" src="img/f-watermelon.webp" alt="بطيخ"></span><span class="frow"><span class="fname">بطيخ</span><span class="fpr">60<small>ج</small></span></span></a><a class="ftile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%AE%D9%88%D8%AE%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="fimg"><img loading="lazy" src="img/f-peach.webp" alt="خوخ"></span><span class="frow"><span class="fname">خوخ</span><span class="fpr">60<small>ج</small></span></span></a><a class="ftile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%83%D9%8A%D9%88%D9%8A%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="fimg"><img loading="lazy" src="img/f-kiwi.webp" alt="كيوي"></span><span class="frow"><span class="fname">كيوي</span><span class="fpr">60<small>ج</small></span></span></a><a class="ftile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%AC%D9%88%D8%A7%D9%81%D9%87%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="fimg"><img loading="lazy" src="img/f-guava.webp" alt="جوافه"></span><span class="frow"><span class="fname">جوافه</span><span class="fpr">60<small>ج</small></span></span></a><a class="ftile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%85%D9%88%D8%B2%20%D8%AD%D9%84%D9%8A%D8%A8%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="fimg"><img loading="lazy" src="img/f-banana.webp" alt="موز حليب"></span><span class="frow"><span class="fname">موز حليب</span><span class="fpr">60<small>ج</small></span></span></a><a class="ftile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%83%D9%86%D8%AA%D8%A7%D9%84%D9%88%D8%A8%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="fimg"><img loading="lazy" src="img/f-cantaloupe.webp" alt="كنتالوب"></span><span class="frow"><span class="fname">كنتالوب</span><span class="fpr">60<small>ج</small></span></span></a><a class="ftile" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%84%D9%8A%D9%85%D9%88%D9%86%20%E2%80%94%2045%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="fimg"><img loading="lazy" src="img/f-lemon.webp" alt="ليمون"></span><span class="frow"><span class="fname">ليمون</span><span class="fpr">45<small>ج</small></span></span></a></div>
+  </section>
+  <section class="sec rev" id="market">
+    <div class="banner">
+      <img loading="lazy" src="img/b-market.webp" alt="الماركت">
+      <span class="bov"></span>
+      <div class="btxt">
+        <span class="bnum">06</span>
+        <h2>الماركت</h2>
+        <span class="bcount">22 صنف</span>
+      </div>
+      <p class="btag">مشروبات ساقعة جاهزة</p>
+    </div>
+    <div class="plist"><a class="prow" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%A8%D9%8A%D8%A8%D8%B3%D9%8A%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pnm">بيبسي</span><span class="pdots"></span><span class="pp">30<small>ج</small></span></a><a class="prow" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%83%D9%88%D9%84%D8%A7%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pnm">كولا</span><span class="pdots"></span><span class="pp">30<small>ج</small></span></a><a class="prow" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%85%D9%8A%D8%B1%D8%A7%D9%86%D8%AF%D8%A7%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pnm">ميراندا</span><span class="pdots"></span><span class="pp">30<small>ج</small></span></a><a class="prow" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%B3%D9%8A%DA%A4%D9%86%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pnm">سيڤن</span><span class="pdots"></span><span class="pp">30<small>ج</small></span></a><a class="prow" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%B3%D8%A8%D8%B1%D8%A7%D9%8A%D8%AA%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pnm">سبرايت</span><span class="pdots"></span><span class="pp">30<small>ج</small></span></a><a class="prow" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%81%D9%8A%D8%B1%D9%88%D8%B2%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pnm">فيروز</span><span class="pdots"></span><span class="pp">30<small>ج</small></span></a><a class="prow" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%B4%D9%88%D9%8A%D8%A8%D8%B3%20%D8%A7%D9%86%D8%A7%D9%86%D8%A7%D8%B3%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pnm">شويبس اناناس</span><span class="pdots"></span><span class="pp">30<small>ج</small></span></a><a class="prow" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%B4%D9%88%D9%8A%D8%A8%D8%B3%20%D8%B1%D9%85%D8%A7%D9%86%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pnm">شويبس رمان</span><span class="pdots"></span><span class="pp">30<small>ج</small></span></a><a class="prow" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20V%20%D9%83%D9%88%D9%84%D8%A7%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pnm">V كولا</span><span class="pdots"></span><span class="pp">30<small>ج</small></span></a><a class="prow" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20V%20%D9%84%D9%8A%D9%85%D9%88%D9%86%20%D9%86%D8%B9%D9%86%D8%A7%D8%B9%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pnm">V ليمون نعناع</span><span class="pdots"></span><span class="pp">30<small>ج</small></span></a><a class="prow" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20V%20%D8%A8%D9%84%D9%88%D8%A8%D9%8A%D8%B1%D9%8A%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pnm">V بلوبيري</span><span class="pdots"></span><span class="pp">30<small>ج</small></span></a><a class="prow" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20V%20%D8%B3%DA%A4%D9%86%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pnm">V سڤن</span><span class="pdots"></span><span class="pp">30<small>ج</small></span></a><a class="prow" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20V%20%D8%B1%D9%88%D9%85%D8%A7%D9%86%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pnm">V رومان</span><span class="pdots"></span><span class="pp">30<small>ج</small></span></a><a class="prow" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D9%81%D9%8A%D9%88%D8%B1%D9%8A%20%E2%80%94%2035%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pnm">فيوري</span><span class="pdots"></span><span class="pp">35<small>ج</small></span></a><a class="prow" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%B1%D8%A7%D9%86%D9%8A%20%E2%80%94%2035%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pnm">راني</span><span class="pdots"></span><span class="pp">35<small>ج</small></span></a><a class="prow" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%A7%D8%B3%D8%AA%D9%8A%D9%86%D8%AC%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pnm">استينج</span><span class="pdots"></span><span class="pp">30<small>ج</small></span></a><a class="prow" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%AC%D9%88%D8%B1%D9%8A%D9%84%D8%A7%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pnm">جوريلا</span><span class="pdots"></span><span class="pp">30<small>ج</small></span></a><a class="prow" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%AA%D9%88%D9%8A%D8%B3%D8%AA%20%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pnm">تويست كلاسيك</span><span class="pdots"></span><span class="pp">30<small>ج</small></span></a><a class="prow" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%AA%D9%88%D9%8A%D8%B3%D8%AA%20%D9%81%D8%B1%D8%A7%D9%88%D9%84%D9%87%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pnm">تويست فراوله</span><span class="pdots"></span><span class="pp">30<small>ج</small></span></a><a class="prow" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%AA%D9%88%D9%8A%D8%B3%D8%AA%20%D8%A8%D8%B7%D9%8A%D8%AE%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pnm">تويست بطيخ</span><span class="pdots"></span><span class="pp">30<small>ج</small></span></a><a class="prow" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%AA%D9%88%D9%8A%D8%B3%D8%AA%20%D8%A8%D9%84%D9%88%D8%A8%D8%B1%D9%8A%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pnm">تويست بلوبري</span><span class="pdots"></span><span class="pp">30<small>ج</small></span></a><a class="prow" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo%3A%20%D8%AA%D9%88%D9%8A%D8%B3%D8%AA%20%D9%85%D9%83%D8%B3%20%D8%A8%D8%B1%D9%8A%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener"><span class="pnm">تويست مكس بري</span><span class="pdots"></span><span class="pp">30<small>ج</small></span></a></div>
+  </section>
+
+    <section class="sec rev" id="arqam">
+      <div class="banner">
+        <img loading="lazy" src="img/b-band.webp" alt="المنيو بالأرقام">
+        <span class="bov"></span>
+        <div class="btxt"><span class="bnum">07</span><h2>المنيو بالأرقام</h2><span class="bcount">نظرة سريعة</span></div>
+        <p class="btag">كل حاجة في المنيو على بعضها</p>
+      </div>
+      <div class="band" style="margin-top:12px">
+        <div class="nums">
+          <div class="n"><b data-count="68">68</b><span>صنف في المنيو</span></div>
+          <div class="n"><b data-count="6">6</b><span>أقسام</span></div>
+          <div class="n"><b data-count="15">15</b><span>أرخص صنف بالجنيه</span></div>
+        </div>
+        <div class="bars">
+          <div class="bar"><span class="bl">القهوة</span><span class="track"><i class="fill" data-w="32"></i></span><b>7</b></div>
+          <div class="bar"><span class="bl">الشاي</span><span class="track"><i class="fill" data-w="36"></i></span><b>8</b></div>
+          <div class="bar"><span class="bl">مشروبات ساخنة</span><span class="track"><i class="fill" data-w="59"></i></span><b>13</b></div>
+          <div class="bar"><span class="bl">الصودا</span><span class="track"><i class="fill" data-w="36"></i></span><b>8</b></div>
+          <div class="bar"><span class="bl">الفرش</span><span class="track"><i class="fill" data-w="45"></i></span><b>10</b></div>
+          <div class="bar"><span class="bl">الماركت</span><span class="track"><i class="fill" data-w="100"></i></span><b>22</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec rev" id="contact">
+      <div class="banner">
+        <img loading="lazy" src="img/b-contact.webp" alt="كافيه Bebo">
+        <span class="bov"></span>
+        <div class="btxt"><span class="bnum">08</span><h2>تواصل معنا</h2><span class="bcount">كافيه Bebo</span></div>
+        <p class="btag">قاعدين مستنيينك</p>
+      </div>
+      <div class="contact" style="margin-top:12px">
+        <h3>كافيه Bebo</h3>
+        <div class="crow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><span>شارع البحر الأعظم - طريق الفنية</span></div>
+        <div class="crow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C4 4.1 5.1 3 6.5 3h1.2c.6 0 1.1.4 1.3 1l.8 2.4c.2.5 0 1-.4 1.3l-1 .8a12 12 0 0 0 5.1 5.1l.8-1c.3-.4.8-.6 1.3-.4l2.4.8c.6.2 1 .7 1 1.3v1.2C19 15.9 17.9 17 16.5 17 9.6 17 4 11.4 4 5.5z"/></svg><a href="tel:01113842005">01113842005</a></div>
+        <div class="cbtns">
+          <a class="cbtn wa" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo" target="_blank" rel="noopener">اطلب على واتساب</a>
+          <a class="cbtn tel" href="tel:01113842005">اتصل بينا</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="colophon">
+  <div class="wrap">
+    <p class="mark">كافيه Bebo</p>
+    <p class="addr2">شارع البحر الأعظم - طريق الفنية</p>
+    <p class="tel2"><a href="tel:01113842005">01113842005</a></p>
+    <div class="design">
+      <span class="badge">آ</span>
+      <p class="dc">تم التصميم من شركة <a href="https://www.tiktok.com/@artshot4" target="_blank" rel="noopener">آرت شوت</a> للدعاية والسوشيال ميديا والإعلان
+        <span class="who">Eng Abdallh Tolpa</span>
+        <span class="ph">01226993212 / 01113825643</span>
+        <span class="credit-note">TikTok: @artshot4</span>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<div class="orderbar">
+  <div class="inner">
+    <a class="main" href="https://wa.me/201113842005?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20Bebo" target="_blank" rel="noopener">اطلب دلوقتي</a>
+    <a class="call" href="tel:01113842005" aria-label="اتصل بالكافيه"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C4 4.1 5.1 3 6.5 3h1.2c.6 0 1.1.4 1.3 1l.8 2.4c.2.5 0 1-.4 1.3l-1 .8a12 12 0 0 0 5.1 5.1l.8-1c.3-.4.8-.6 1.3-.4l2.4.8c.6.2 1 .7 1 1.3v1.2C19 15.9 17.9 17 16.5 17 9.6 17 4 11.4 4 5.5z"/></svg></a>
+  </div>
+</div>
+
+<script>
+(function(){
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var secs=chips.map(function(c){return document.querySelector(c.getAttribute('href'));});
+  function activate(id){chips.forEach(function(c){c.classList.toggle('active',c.getAttribute('href')==='#'+id);});}
+  if('IntersectionObserver' in window){
+    var spy=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)activate(e.target.id);});},
+      {rootMargin:'-45% 0px -50% 0px',threshold:0});
+    secs.forEach(function(s){if(s)spy.observe(s);});
+    var revs=[].slice.call(document.querySelectorAll('.rev'));
+    var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target);}});},{threshold:.12});
+    revs.forEach(function(r){rio.observe(r);});
+    var band=document.querySelector('.band');
+    if(band){
+      var nums=[].slice.call(band.querySelectorAll('[data-count]'));
+      var fills=[].slice.call(band.querySelectorAll('.fill'));
+      var bio=new IntersectionObserver(function(es){es.forEach(function(e){ if(!e.isIntersecting)return; bio.disconnect();
+        nums.forEach(function(n,i){var t=parseInt(n.getAttribute('data-count'),10)||0;n.textContent='0';
+          setTimeout(function(){var t0=Date.now(),dur=900;
+            var tick=function(){var p=Math.min(1,(Date.now()-t0)/dur);n.textContent=Math.round(t*(1-Math.pow(1-p,3)));
+              if(p<1)setTimeout(tick,40);else n.textContent=t;};tick();},i*80);});
+        fills.forEach(function(f,i){setTimeout(function(){f.style.width=(f.getAttribute('data-w')||0)+'%';},i*90);});
+      });},{threshold:.25});
+      bio.observe(band);
+    }
+  } else {
+    [].slice.call(document.querySelectorAll('.rev')).forEach(function(r){r.classList.add('in');});
+  }
+  if(chips.length)activate(chips[0].getAttribute('href').slice(1));
+  // keep the active chip in view
+  document.addEventListener('scroll',function(){
+    var a=document.querySelector('.chip.active'); if(!a)return;
+    var sc=document.querySelector('.navscroll'); if(!sc)return;
+    var l=a.offsetLeft-24;
+    if(Math.abs(sc.scrollLeft-l)>60) sc.scrollTo({left:l,behavior:'smooth'});
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
